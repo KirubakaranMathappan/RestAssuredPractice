@@ -1,0 +1,12 @@
+{
+      "id": "4",
+      "firstName": "Kiruba",
+      "lastName": "Karan",
+      "gender": "male",
+      "age": 31,
+      "number": "7349232382",
+      "address": [
+        "Chepak",
+        "Chennai"
+      ]
+    }
